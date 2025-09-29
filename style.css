@@ -1,0 +1,370 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #ff4081;
+  color: white;
+  /* padding: 1rem; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 4px;
+
+  position: sticky;   
+  top: 0;             
+  z-index: 1000; 
+}
+
+header ul li a{
+  /* padding: 0% 0% 20px 20px; */
+  /* gap: 10px; */
+  display: flex;
+  align-items: center;
+  padding: 15px 4px;
+}
+
+
+
+/* header nav ul li a,
+header nav ul li button {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 8px 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+header {
+  background: #ff4081;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Align logo + nav vertically */
+  /* padding: 10px 20px;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;   /* Ensures all li and button align vertically */
+  /* gap: 20px;             /* Space between items */
+  /* margin: 0; */
+  /* padding: 0; */
+/* } */
+
+/* header nav ul li { */
+  /* display: flex; */
+  /* align-items: center; */
+/* }  */ 
+
+ /* header nav ul li a,
+header nav ul li button {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 10px 4px;
+  border: none;
+  background: none;
+  cursor: pointer;
+} */
+/*  
+header nav ul li button.logout-btn {
+  background: white;
+  color: #ff4081;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header nav ul li button.logout-btn:hover {
+  background: #f1f1f1;
+} */
+
+
+.auth-container {
+  max-width: 400px;
+  margin: 5rem auto;
+  padding: 2rem;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.auth-container input, button {
+  width: 100%;
+  padding: 0.7rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.auth-container button {
+  background: #ff4081;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.scanner ul {
+  list-style: none;
+  display: flex;              /* items in a row */
+  justify-content: center;    /* center horizontally */
+  align-items: center;        /* align vertically */
+  gap: 20px;                  /* space between items */
+  margin: 0;
+  padding: 0;
+
+}
+
+.scanner ul li {
+  display: flex;
+  align-items: center;
+
+}
+
+.scanner ul li a {
+  color: #ff4081;
+  text-decoration: none;
+  padding: 15px 8px;
+  font-size: 1rem;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 1rem;
+  margin: 2rem;
+}
+
+.grid div {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+/* HEADER */
+.site-header {
+  background: #ff4081;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 25px;
+
+}
+.site-header .logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.site-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  padding-block-start: 2rem;
+}
+.site-header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  text-align: center;
+}
+
+.site-header nav button {
+  text-align: center;
+  
+  margin-block-end: 3rem;
+}
+/*logout*/
+.logout-btn {
+  background: white;
+  color: #ff4081;
+  border: 1px solid #ff4081;
+  padding: 0.3rem 0.3rem;
+  font-size: 0.85rem;       /* smaller text */
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #ff80ab;
+  color: white;
+
+}
+
+.hero {
+  max-height: fit-content;
+  margin: 2px 0;
+  padding: 0;
+}
+/*image uploader*/
+/* Scanner Section */
+.scanner {
+  text-align: center;
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.scanner input[type="file"] {
+  margin: 1rem 0;
+}
+
+#scanBtn {
+  background: #ff4081;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  max-width: fit-content;
+}
+
+#scanBtn:hover {
+  background: #ff80ab;
+}
+
+.preview {
+  display: flex;
+  justify-content: center; /* centers horizontally */
+  align-items: center;     /* centers vertically if height is set */
+  margin-top: 15px;
+}
+
+.preview img {
+  margin-top: 1rem;
+  max-width: 30%;
+  max-height: 30%;
+  border-radius: 10px;
+  display: block; /* hidden until upload */
+  align-items: center;
+  justify-content: center; 
+}
+
+.occasion {
+  margin: 1.5rem 0;
+}
+
+.suggestion-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px dashed #ff4081;
+  border-radius: 8px;
+  background: #fff0f6;
+  color: #333;
+  font-weight: 500;
+}
+
+
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, #ff80ab, #ff4081);
+  color: white;
+}
+.hero h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2.5rem;
+}
+
+/* CATEGORIES */
+.categories {
+  padding: 2rem;
+  align-items: center;
+}
+.category {
+  margin-bottom: 3rem;
+}
+.category h2 {
+  margin-bottom: 1rem;
+  color: #ff4081;
+  display: flex;
+  justify-content: center;
+}
+.category .grid {
+  /* display: grid; */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+
+  display: flex;
+  justify-content: center;  /* Centers images horizontally */
+  /* flex-wrap: wrap; */
+}
+.category img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.category img:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+.site-footer {
+  background: #ff4081;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+
+
+.suggestion-box {
+  text-align: left;
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.category-section {
+  margin-bottom: 20px;
+}
+
+.category-section h4 {
+  margin-bottom: 10px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.image-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+

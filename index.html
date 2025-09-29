@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion Suggestor</title>
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">✨ Look Right</div>
+    <nav>
+      <ul>
+        <li><a href="#clothes">Clothes</a></li>
+        <li><a href="#jewellery">Jewellery</a></li>
+        <li><a href="#hairstyle">Hairstyles</a></li>
+        <li><a href="#footwear">Footwear</a></li>
+        <!-- <li><a href="{{ url_for('signup') }}">Signup</a></li>
+        <li><a href="/">Login</a></li> -->
+        <li><button id="logoutBtn" class="logout-btn">Logout</button></li>
+      </ul>
+    </nav>
+  </header>
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/posenet"></script> -->
+
+  <section class="hero">
+    <h1>Welcome, <span id="userName"></span> 👋</h1>
+    <p>Discover your personalized fashion inspirations today!</p>
+  </section>
+  
+<section class="scanner">
+  <h2>📸 Upload Your Photo</h2>
+  <p>Upload a full-body photo to get personalized fashion suggestions!</p>
+
+  <form action="/predict" method="post" enctype="multipart/form-data">
+        <input type="file" id="photoInput" name="file" accept="image/*" required>
+        
+        <button id="scanBtn" type="submit">Upload & Predict</button>
+
+        <div class="preview">
+          <img id="photoPreview" alt="Your photo will appear here">
+        </div>
+  </form>
+
+  <!-- <input type="file" id="photoInput" accept="image/*">
+  <button id="scanBtn">Scan & Suggest</button> -->
+
+  <!-- <div class="preview">
+    <img id="photoPreview" alt="Your photo will appear here">
+  </div> -->
+
+  {% if result %}
+        <h3>Your Body Shape Is: {{ result }}</h3>
+  {% endif %}
+
+
+
+  <div class="occasion">
+    <label for="occasionSelect">Choose Occasion:</label>
+    <select id="occasionSelect">
+      <option value="casual">Casual</option>
+      <option value="party">Party</option>
+      <option value="wedding">Wedding</option>
+      <option value="office">Office</option>
+    </select>
+  </div>
+
+  <ul>
+      <li><a href="#clothes">Clothes</a></li>
+      <li><a href="#jewellery">Jewellery</a></li>
+      <li><a href="#hairstyle">Hairstyles</a></li>
+      <li><a href="#footwear">Footwear</a></li>
+  </ul>
+</section>
+
+
+  <!-- CATEGORY SECTIONS -->
+  <main class="categories">
+    <section id="clothes" class="category">
+      <h2>👗 Clothes</h2>
+      <div class="grid">
+        
+      </div>
+    </section>
+
+    <section id="jewellery" class="category">
+      <h2>💍 Jewellery</h2>
+      <div class="grid">
+       
+      </div>
+    </section>
+
+    <section id="hairstyle" class="category">
+      <h2>💇 Hairstyles</h2>
+      <div class="grid">
+        
+    </section>
+
+    <section id="footwear" class="category">
+      <h2>👠 Footwear</h2>
+      <div class="grid">
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Fashion Suggestor | Designed with ❤️ for Women</p>
+  </footer>
+
+  <script>
+  // Pass Flask variable into JS
+  const predictedBodyType = "{{ result if result else '' }}";
+  </script>
+  <script>
+  const staticUrl = "{{ url_for('static', filename='images/') }}";
+  </script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
